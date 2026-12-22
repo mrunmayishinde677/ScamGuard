@@ -1,4 +1,6 @@
 venv/
+linux_env/
 __pycache__/
 *.pyc
 .vscode/
+app copy.py
